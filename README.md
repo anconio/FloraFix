@@ -1,3 +1,4 @@
+<img width="1123" height="794" alt="FloraFix_png" src="https://github.com/user-attachments/assets/ab1cdc63-2b12-40a7-85be-e7d7fffef4e7" />
 Tim: Tina Jovanović, Renata Milevoj, Ani Jerčinović, Valentino Krstinić i Antonio Miškulin
 
 FloraFix je aplikacija koja koristi umjetnu inteligenciju za analizu zdravlja biljaka putem fotografija koje korisnici učitavaju. Osnovna funkcionalnost sustava je prepoznavanje potencijalnih problema na biljkama te davanje personaliziranih savjeta za njihovu njegu. Cilj FloraFix-a je pomoći korisnicima da uzgajaju zdrave biljke uz minimalan trud i maksimalnu informiranost.
