@@ -3,8 +3,13 @@ const routes = [
     path: '/',
     component: () => import('@/layouts/MainLayout.vue'),
     children: [
-      { path: '', component: () => import('@/pages/IndexPage.vue') },
-      { path: 'second', component: () => import('@/pages/SecondPage.vue') }
+      { path: '', component: () => import('@/pages/HomePage.vue') },
+      { path: 'florum', component: () => import('@/pages/Florum.vue') },
+      { path: 'prijava', component: () => import('@/pages/Prijava.vue') },
+      { path: 'registracija', component: () => import('@/pages/Registracija.vue') },
+      { path: 'profil', component: () => import('@/pages/Profil.vue') },
+      { path: 'baza', component: () => import('@/pages/BazaBiljaka.vue') },
+      { path: 'AI', component: () => import('@/pages/AI_fotografija.vue') }
     ]
   },
 
