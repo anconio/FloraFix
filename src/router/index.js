@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 import { currentUser } from '../services/auth.js';
+=======
+import { currentUser } from '/src/services/auth';
+>>>>>>> f25e5ee12f92946aafb29655a99e13219c8878c0
 import { defineRouter } from '#q-app'
 import {
   createMemoryHistory,
@@ -35,6 +39,17 @@ export default defineRouter((/* { store, ssrContext } */) => {
     // quasar.conf.js -> build -> publicPath
     history: createHistory(import.meta.env.QUASAR_VUE_ROUTER_BASE)
   })
+    Router.beforeEach((to) => {
+    const protectedPage = to.matched.some(
+      record => record.meta.requiresAuth
+    );
+    if (protectedPage && !currentUser.value) {
+      return { path: '/prijava', query: { redirect: to.fullPath } };
+    }
+    return true;
+    });
+
+
 
   Router.beforeEach((to) => {
     const protectedPage = to.matched.some(

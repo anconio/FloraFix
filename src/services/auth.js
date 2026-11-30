@@ -1,7 +1,12 @@
 import { ref } from 'vue';
  
+<<<<<<< HEAD
 const USERS_KEY = 'fieldlog_users';
 const SESSION_KEY = 'fieldlog_session';
+=======
+const USERS_KEY = 'FloraFix_users';
+const SESSION_KEY = 'FloraFix_session';
+>>>>>>> f25e5ee12f92946aafb29655a99e13219c8878c0
  
 function readUsers() {
   try {
@@ -79,3 +84,7 @@ export function logout() {
   localStorage.removeItem(SESSION_KEY);
   currentUser.value = null;
 }
+<<<<<<< HEAD
+=======
+
+>>>>>>> f25e5ee12f92946aafb29655a99e13219c8878c0

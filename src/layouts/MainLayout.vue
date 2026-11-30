@@ -39,14 +39,24 @@
 <script setup>
 import { ref } from 'vue';
 import { useRouter } from 'vue-router';
+<<<<<<< HEAD
 import { currentUser, logout } from '../services/auth.js';
+=======
+import { currentUser, logout } from '/src/services/auth';
+>>>>>>> f25e5ee12f92946aafb29655a99e13219c8878c0
 const router = useRouter();
 const drawer = ref(false);
 const privateMenu = [
   { label: 'Profil', to: '/profil' },
+<<<<<<< HEAD
   { label: 'Baza Biljaka', to: '/bazabiljaka' },
   { label: 'Florum', to: '/florum' },
   { label: 'AI Fotografija', to: '/aifotografija' }
+=======
+  { label: 'Baza biljaka', to: '/baza' },
+  { label: 'Florum', to: '/florum' },
+  { label: 'AI fotografija', to: '/AI' }
+>>>>>>> f25e5ee12f92946aafb29655a99e13219c8878c0
 ];
 function odjavi() {
   logout();

@@ -9,7 +9,11 @@
       <q-input v-model="email" label="E-adresa" type="email" outlined
         :rules="[v => /.+@.+\..+/.test(v) || 'Unesite valjanu e-adresu']" />
       <q-input v-model="lozinka" label="Lozinka" type="password" outlined
+<<<<<<< HEAD
         :rules="[v => v.length >= 6 || 'Najmanje 6 znakova']" />
+=======
+        :rules="[v => v.length >= 8 || 'Najmanje 8 znakova']" />
+>>>>>>> f25e5ee12f92946aafb29655a99e13219c8878c0
       <q-input v-model="potvrda" label="Ponovite lozinku" type="password" outlined
         :rules="[v => v === lozinka || 'Lozinke se ne podudaraju']" />
       <q-banner v-if="greska" class="bg-grey-3 text-dark">{{ greska }}</q-banner>
@@ -21,7 +25,11 @@
 <script setup>
 import { ref } from 'vue';
 import { useRouter } from 'vue-router';
+<<<<<<< HEAD
 import { register } from '../services/auth.js';
+=======
+import { register } from '/src/services/auth';
+>>>>>>> f25e5ee12f92946aafb29655a99e13219c8878c0
 const router = useRouter();
 const ime = ref('');
 const prezime = ref('');
