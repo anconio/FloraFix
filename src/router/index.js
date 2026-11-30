@@ -1,3 +1,4 @@
+import { currentUser } from '../services/auth.js';
 import { defineRouter } from '#q-app'
 import {
   createMemoryHistory,
@@ -7,6 +8,7 @@ import {
 } from 'vue-router'
 
 import routes from './routes.js'
+
 
 /*
  * If not building with SSR mode, you can
@@ -33,6 +35,16 @@ export default defineRouter((/* { store, ssrContext } */) => {
     // quasar.conf.js -> build -> publicPath
     history: createHistory(import.meta.env.QUASAR_VUE_ROUTER_BASE)
   })
+
+  Router.beforeEach((to) => {
+    const protectedPage = to.matched.some(
+      record => record.meta.requiresAuth
+    );
+    if (protectedPage && !currentUser.value) {
+      return { path: '/prijava', query: { redirect: to.fullPath } };
+    }
+    return true;
+  });
 
   return Router
 })
