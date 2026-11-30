@@ -1,24 +1,22 @@
+
 const routes = [
   {
     path: '/',
-    component: () => import('@/layouts/MainLayout.vue'),
+    component: () => import('../layouts/MainLayout.vue'),
     children: [
-      { path: '', component: () => import('@/pages/HomePage.vue') },
-      { path: 'florum', component: () => import('@/pages/Florum.vue') },
-      { path: 'prijava', component: () => import('@/pages/Prijava.vue') },
-      { path: 'registracija', component: () => import('@/pages/Registracija.vue') },
-      { path: 'profil', component: () => import('@/pages/Profil.vue') },
-      { path: 'baza', component: () => import('@/pages/BazaBiljaka.vue') },
-      { path: 'AI', component: () => import('@/pages/AI_fotografija.vue') }
+      { path: '', component: () => import('../pages/HomePage.vue') },
+      { path: 'prijava', component: () => import('../pages/Prijava.vue') },
+      { path: 'registracija', component: () => import('../pages/Registracija.vue') },
+      { path: 'profil', component: () => import('../pages/Profil.vue'),
+        meta: { requiresAuth: true } },
+      { path: 'baza', component: () => import('../pages/BazaBiljaka.vue'),
+        meta: { requiresAuth: true } },
+      { path: 'AI', component: () => import('../pages/AI_fotografija.vue'),
+        meta: { requiresAuth: true } },
+      { path: 'florum', component: () => import('../pages/Florum.vue'),
+        meta: { requiresAuth: true } }
     ]
   },
-
-  // Always leave this as last one,
-  // but you can also remove it
-  {
-    path: '/:catchAll(.*)*',
-    component: () => import('@/pages/ErrorNotFound.vue')
-  }
-]
-
-export default routes
+  { path: '/:catchAll(.*)*', component: () => import('../pages/ErrorNotFound.vue') }
+];
+export default routes;
